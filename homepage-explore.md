@@ -6,16 +6,13 @@ The homepage of the open contracting portal gives an overview of the whole porta
 
 The homepage provides an easy to use search option. The search bar is present on the start of the homepage. To begin your search you can type the search text in the search bar. The search text can include the name of the contractor, the procuring agency or the name of the goods or service. After typing the search text hit enter. After you hit enter you will be redirected to the search results page where the result of your search query is presented in a tabular format.
 
-![home-search](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/572da2c421404adac9171cac1e20d5dd/home-search.jpeg)
+![image](https://cloud.githubusercontent.com/assets/120488/22537568/c538f476-e933-11e6-8ef8-44ffa688aca7.png)
 
 You can also use the advanced search option. The advanced search provides extra filters which can be used to narrow down your search. This is useful if you already know what you are searching for. To use advanced search, click on advance-filter just below the search bar. This will open up the advance search options. The search options include Contractor name, Contracting Agency name, contract value range, start and end date. You can start typing and the list will narrow down the options.
 
-![advance-search-trig](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/01ed8d58ea4cd45db88464a9f71a4e4a/advance-search-trig.jpeg)
+![image](https://cloud.githubusercontent.com/assets/120488/22537579/dc1641b2-e933-11e6-8f81-e52bd718e04b.png)
 
-
-![advance-search](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/452ad8ab766ad1063e2d29a2dbba66bf/advance-search.jpeg)
-
-
+![image](https://cloud.githubusercontent.com/assets/120488/22537588/ef7c42ce-e933-11e6-9219-182408c45449.png)
 
 ## Stats and Comparisons
 
@@ -27,20 +24,20 @@ The homepage also provides a comparison and statistics on different criteria. Th
 * Top 5 goods and services procured
 
 
-![home-stats](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/0a0e41964827a676f5a5f9c471e002e2/home-stats.jpeg)
+![image](https://cloud.githubusercontent.com/assets/120488/22537597/00ab2182-e934-11e6-9ce4-2d6c157445cc.png)
 
 
 ## List of Contracts
 
 Finally the homepage also shows the list of contracts which have been issued.The information is shown in a tabular format. 
 
-![home-list](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/1d6c93911da828b74d6b73129948146b/home-list.jpeg)
-
+![image](https://cloud.githubusercontent.com/assets/120488/22537606/1102d80e-e934-11e6-828e-b9483b6965f3.png)
 
 You can also filter the list by typing in a search text in the search bar. The results are automatically filtered as you type.
 
-![home-list-search](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/7079560be8c0f6944d8782d117b8b0b1/home-list-search.jpeg)
+![image](https://cloud.githubusercontent.com/assets/120488/22537613/21cb7768-e934-11e6-8c4c-6d80df6b9549.png)
 
 You can also sort the list based on the fields on the column such as, contract id, start date, end date and amount. To sort just click on the column heading that you want to sort by. It will sort in the ascending order. If you click it again it will sort in the descending order.
 
-![home-list-sort](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/bd8f2efeffb095f36c356402a6184d20/home-list-sort.jpeg)
+![image](https://cloud.githubusercontent.com/assets/120488/22537626/38596670-e934-11e6-9dda-a679ead60e14.png)
+
