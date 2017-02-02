@@ -1,6 +1,6 @@
 [Introduction](introduction)
 
-[Exploring the Homepage](homepage-explore)
+[Exploring the Homepage](Exploring-the-Homepage)
 
 [Viewing Tenders](tenders)
 
